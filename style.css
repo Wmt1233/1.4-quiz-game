@@ -1,0 +1,124 @@
+/* 基础样式 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+}
+
+/* 屏幕切换样式 */
+.screen {
+    display: none;
+    padding: 40px;
+    text-align: center;
+}
+
+.screen.active {
+    display: block;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* 按钮样式 */
+button {
+    cursor: pointer;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.start-btn, .restart-btn {
+    background-color: #4CAF50;
+    color: white;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.start-btn:hover, .restart-btn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.answer-btn {
+    background-color: #e0e7ff;
+    color: #333;
+    width: 100%;
+    text-align: left;
+    margin: 8px 0;
+    padding: 15px;
+}
+
+.answer-btn:hover {
+    background-color: #c7d2fe;
+}
+
+/* 题目页样式 */
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.progress-container {
+    height: 10px;
+    background-color: #eee;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #4CAF50;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.answers-container {
+    margin-top: 30px;
+}
+
+/* 答案反馈样式 */
+.correct {
+    background-color: #a5d6a7;
+    border: 2px solid #4CAF50;
+}
+
+.incorrect {
+    background-color: #ffcdd2;
+    border: 2px solid #f44336;
+}
+
+/* 结果页样式 */
+#result-message {
+    font-size: 20px;
+    margin: 20px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
